@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import hero from '../assets/hero_section.png';
 
 function Home() {
   return (
@@ -6,31 +7,7 @@ function Home() {
       <section className="py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 flex justify-center">
-            <div className="pixel-mushroom">
-              <svg width="200" height="200" viewBox="0 0 200 200" className="mx-auto">
-                <rect x="60" y="40" width="80" height="20" fill="black" />
-                <rect x="50" y="60" width="100" height="20" fill="black" />
-                <rect x="40" y="80" width="120" height="20" fill="black" />
-                <rect x="30" y="100" width="140" height="20" fill="black" />
-
-                <rect x="70" y="50" width="60" height="10" fill="#E57373" />
-                <rect x="60" y="70" width="80" height="10" fill="#E57373" />
-                <rect x="50" y="90" width="100" height="10" fill="#E57373" />
-                <rect x="40" y="110" width="120" height="10" fill="#E57373" />
-
-                <rect x="80" y="70" width="20" height="10" fill="white" />
-                <rect x="100" y="70" width="20" height="10" fill="white" />
-
-                <rect x="70" y="120" width="60" height="20" fill="black" />
-                <rect x="70" y="140" width="60" height="20" fill="white" />
-                <rect x="70" y="160" width="60" height="20" fill="white" />
-
-                <rect x="60" y="170" width="20" height="10" fill="black" />
-                <rect x="80" y="170" width="20" height="10" fill="black" />
-                <rect x="100" y="170" width="20" height="10" fill="black" />
-                <rect x="120" y="170" width="20" height="10" fill="black" />
-              </svg>
-            </div>
+            <img src={hero} alt="hero section image" className='w-90 h-90' />
           </div>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
@@ -43,19 +20,19 @@ function Home() {
           <div className="flex justify-center space-x-4 mt-8">
             <Link
               to="/contact"
-              className="bg-[#76C893] hover:bg-[#5eb87a] text-white font-bold py-3 px-8 rounded-lg transition-colors uppercase"
+              className="bg-[#38B000] hover:bg-[#315c3e] text-white font-bold py-3 px-8 rounded-lg transition-colors uppercase"
             >
               Lets start
             </Link>
             <Link
               to="/projects"
-              className="bg-gray-400 hover:bg-gray-500 text-white font-bold py-3 px-8 rounded-lg transition-colors uppercase"
+              className="bg-[#38B00033] hover:bg-[#2a680d33] text-black font-bold py-3 px-8 rounded-lg transition-colors uppercase"
             >
               Our Work
             </Link>
           </div>
         </div>
-      </section>
+      </section>  
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
