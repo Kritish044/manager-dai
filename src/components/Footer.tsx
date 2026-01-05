@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Mail, Phone } from 'lucide-react';
+import logo from '../assets/logo.png'
 
 function Footer() {
   return (
@@ -7,7 +8,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="text-lg font-bold mb-4">Logo</h3>
+            <img src={logo} alt="logo" className="w-14 h-14 bg-white" />
             <p className="text-gray-400 text-sm mb-4">
               The proper footer will propeller time.com
               you more to make better choices and
@@ -77,15 +78,15 @@ function Footer() {
             <h3 className="text-lg font-bold mb-4">Contact</h3>
             <ul className="space-y-3">
               <li className="flex items-start text-gray-400 text-sm">
-                <MapPin className="w-4 h-4 mr-2 mt-1 flex-shrink-0 text-[#E57373]" />
+                <MapPin className="w-4 h-4 mr-2 mt-1 shrink-0 text-[#E57373]" />
                 <span>44 Danvers, NV City, USA 70-102</span>
               </li>
               <li className="flex items-center text-gray-400 text-sm">
-                <Mail className="w-4 h-4 mr-2 flex-shrink-0 text-[#E57373]" />
+                <Mail className="w-4 h-4 mr-2 shrink-0 text-[#E57373]" />
                 <span>lormansyt@mmesy.uk</span>
               </li>
               <li className="flex items-center text-gray-400 text-sm">
-                <Phone className="w-4 h-4 mr-2 flex-shrink-0 text-[#E57373]" />
+                <Phone className="w-4 h-4 mr-2 shrink-0 text-[#E57373]" />
                 <span>+1 (365)-965-8522</span>
               </li>
             </ul>

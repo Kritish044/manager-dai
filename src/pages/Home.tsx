@@ -3,7 +3,7 @@ import hero from '../assets/hero_section.png';
 
 function Home() {
   return (
-    <div className="bg-[#E5E5E5]">
+    <div className="bg-[#EDF2F4]">
       <section className="py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 flex justify-center">

@@ -7,7 +7,7 @@ function Careers() {
   ];
 
   return (
-    <div className="bg-[#E5E5E5] min-h-screen py-16 px-4">
+    <div className="bg-[#EDF2F4] min-h-screen py-16 px-4">
       <div className="max-w-4xl mx-auto">
         <h1 className="text-5xl font-bold text-center mb-4 uppercase">Join Our Team</h1>
         <p className="text-center text-gray-700 mb-12 text-lg">
