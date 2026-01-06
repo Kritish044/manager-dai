@@ -1,4 +1,4 @@
-#Manager DAI
+# Manager DAI
 
 Manager DAI is a simple and responsive landing page built using React and Vite. It is designed to be fast, lightweight, and easy to customize for showcasing a product, service, or personal project.
 
@@ -21,15 +21,15 @@ Vite
 CSS / Tailwind CSS (if used)
 
 📦 Installation & Setup
-# Clone the repository
-git clone https://github.com/Kritish044/manager-dai
+## Clone the repository
+```git clone https://github.com/Kritish044/manager-dai```
 
 
-# Navigate to the project folder
-cd manager-dai
+## Navigate to the project folder
+```cd manager-dai```
 
-# Install dependencies
-npm install
+## Install dependencies
+```npm install```
 
-# Start development server
-npm run dev
+## Start development server
+```npm run dev```
